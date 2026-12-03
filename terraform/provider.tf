@@ -5,7 +5,7 @@ terraform {
   required_providers {
     hcloud = {
       source  = "hetznercloud/hcloud"
-      version = "~> 1.70.0"
+      version = "~> 1.71.0"
     }
     random = {
       source  = "hashicorp/random"
